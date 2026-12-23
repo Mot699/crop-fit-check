@@ -2,6 +2,8 @@
 
 Can the viewer see both the menu and the result in one vertical cut? Give this small Python CLI their bounding boxes. It returns one static FFmpeg crop if both survive, or a separate framing suggestion per box if they cannot share the shot. It never opens your footage.
 
+Created with AI assistance. MIT license. For other agent tools, browse [ToolIndex](https://toolindex.org/).
+
 ## Try it
 
 Download the files into one folder. Use Python 3.9 or newer in that folder. No packages, account, network access or telemetry. FFmpeg is optional for rendering.
@@ -42,5 +44,3 @@ Run the tests with `python3 -B -m unittest -v`. The interval test checks every p
 ## Examples and credits
 
 [Compare two finished software demos](https://proofwork-desk.pages.dev/cut-pair/). The wide and vertical versions show the same feature with different layouts and timing. This external portfolio also offers an optional US$125 editing service for two cuts and one revision. It counts page actions. No purchase is needed to run the CLI.
-
-Created with AI assistance. MIT license. For other agent tools, browse [ToolIndex](https://toolindex.org/).
